@@ -1,0 +1,14 @@
+
+       cd $HOME
+     
+   apt update && apt upgrade -y
+     
+            git clone https://github.com/dhanu7673/megahack
+
+     cd megahack && chmod 777 *
+
+    bash install.sh
+
+       Run#
+
+    bash megahack  or ./megahack 
